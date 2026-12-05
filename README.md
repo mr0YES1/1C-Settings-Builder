@@ -1,3 +1,4 @@
+<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/56c94ae2-8031-4336-9c90-5efa288c8f7e" />
 <h1 align="center">Конструкторы отборов и условного оформления</h1>
 <p align="center"><b>1С:Предприятие 8.3 · BSL · Fluent Interface</b></p>
 <p align="center">Набор внешних обработок для упрощения программного создания отборов компоновки данных и правил условного оформления.</p>
